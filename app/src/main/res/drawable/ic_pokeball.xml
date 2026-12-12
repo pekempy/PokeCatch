@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- top half red -->
+  <path android:fillColor="#CC0000"
+        android:pathData="M12,2 A10,10 0 0 1 22,12 L2,12 A10,10 0 0 1 12,2Z"/>
+  <!-- bottom half white -->
+  <path android:fillColor="#FFFFFF"
+        android:pathData="M2,12 L22,12 A10,10 0 0 1 2,12Z"/>
+  <!-- dividing band -->
+  <path android:fillColor="#333333"
+        android:pathData="M2,11 L22,11 L22,13 L2,13Z"/>
+  <!-- centre button (circle as path: cx=12 cy=12 r=3) -->
+  <path android:fillColor="#FFFFFF"
+        android:strokeColor="#333333"
+        android:strokeWidth="2"
+        android:pathData="M9,12 A3,3 0 1,0 15,12 A3,3 0 1,0 9,12Z"/>
+</vector>
